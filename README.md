@@ -163,3 +163,7 @@ Summerville, Santiago Ontañón, Sam Snodgrass.
 Only solid tiles become walls in this game: Lode Runner's bricks, and Mario's
 ground, blocks, pipes and cannons. Everything else (ladders, ropes, coins,
 gold, enemies, spawn points) becomes open space.
+
+## License
+
+The code written for this project is under the [MIT License](LICENSE). That doesn't cover third-party material kept here, such as the tutorial projects and their assets in `game_learnings/` and the VGLC levels credited above, which keep their own licenses.
